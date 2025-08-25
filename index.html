@@ -1,0 +1,28 @@
+!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta name="touch-action" content="manipulation">
+  
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Jogo da Memória</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Jogo da Memória</h1>
+  <div id="gameBoard"></div>
+  <div id="info">
+    <span>Movimentos: <span id="moves">0</span></span> |
+    <span>Tempo: <span id="timer">0</span>s</span>
+  </div>
+  <div id="gameOver" class="hidden">
+    <h2>Parabéns! Você terminou!</h2>
+    <p>Movimentos: <span id="finalMoves"></span></p>
+    <p>Tempo: <span id="finalTime"></span> segundos</p>
+    <button id="restartBtn">Jogar Novamente</button>
+  </div>
+  <script src="script.js"></script>
+ 
+
+</body>
+</html>
